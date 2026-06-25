@@ -1,0 +1,13 @@
+[project]
+name = "fastinnagent"
+version = "0.1.0"
+description = "Enterprise agent platform scaffold evolved from the PMC supply chain control agent."
+requires-python = ">=3.10"
+dependencies = ["pymysql>=1.1"]
+
+[project.optional-dependencies]
+api = ["fastapi>=0.110", "uvicorn>=0.29"]
+vector = ["pymilvus>=2.4"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
